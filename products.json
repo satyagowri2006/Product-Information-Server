@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "price": 75000,
+    "Brand": "Apple"
+  },
+  {
+    "id": 2,
+    "name": "Headphones",
+    "price": 2500,
+    "Brand": "Sony"
+  },
+  {
+    "id": 3,
+    "name": "Keyboard",
+    "price": 1500,
+    "Brand": "Logitech"
+  },
+  {
+    "id": 4,
+    "name": "Detergent",
+    "price": 700,
+    "Brand": "Ariel"
+  },
+  {
+    "id": 4,
+    "name": "Mouse",
+    "price": 500,
+    "Brand": "Logitech"
+  },
+  {
+    "id": 5,
+    "name": "AirPods",
+    "price": 5000,
+    "Brand": "Apple"
+  }
+]
